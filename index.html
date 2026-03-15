@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        @font-face{
+        font-family: louis;
+        src: url(Louis\ George\ Cafe.ttf);
+        } 
+        @font-face{
+        font-family: bakego;
+        src: url(BAKEGO-Regular.ttf);
+        }  
+         body{
+            background-image: url(bg.jpg);
+            text-align: center;
+            color: floralwhite;
+            font-family: louis;
+        }
+        div{
+            background-color: rgb(36, 48, 77);
+            padding: 50px;
+            border-radius: 100px;
+            width: 80%;
+            height: 315px;
+            align-items: center;
+            margin-left: 86px;
+            margin-top: 220px;
+            max-height: 315px;
+            opacity: 95%;
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 20px;
+            border-radius: 100px;
+            border: none;
+            background-color: #99668e;
+            color: white;
+            cursor: pointer;
+            width: 200px;
+            font-family: bakego;
+            margin-bottom: 9px;
+        }
+
+        button:hover{
+            background-color: #5d3855;
+        }
+
+        select, input{
+            margin: 5px;
+        }
+
+        #img_results{
+            margin-top: -30px;
+        }
+        h1{
+            font-family: bakego;
+            color:floralwhite;
+            font-size: 40px;
+        }
+        input{
+            font-size: 20px;
+            font-family: louis;
+            border-radius: 50px;
+            width: 800px;
+            text-align: center;
+            color: rgb(36, 48, 77);
+        }
+        #error{
+            font-family: louis;
+            color: floralwhite;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Create Account</h1>
+        <form>
+            <label for="input1">Enter Username:</label><br>
+            <input type="name" id="input1">
+            <br>
+            <label for="input2">Enter Password:</label><br>
+            <input type="name" id="input2">
+        </form>
+        <br>
+        <button py-click="SignUp">Sign Up</button>
+        <br><br>  
+        <p id="error"></p>
+    </div>
+  <script type="py" src="main.py"></script>
+</body>
+</html>
